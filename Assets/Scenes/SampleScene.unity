@@ -1234,6 +1234,7 @@ GameObject:
   - component: {fileID: 1409505050}
   - component: {fileID: 1409505049}
   - component: {fileID: 1409505051}
+  - component: {fileID: 1409505052}
   m_Layer: 0
   m_Name: Wizard
   m_TagString: Hero
@@ -1330,6 +1331,28 @@ MonoBehaviour:
   meleePrefab: {fileID: 0}
   magicPrefab: {fileID: 0}
   faceIcon: {fileID: 0}
+--- !u!95 &1409505052
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1409505048}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a2ea122e0af7a8f46bcc89944267e43a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1566827024
 GameObject:
   m_ObjectHideFlags: 0
