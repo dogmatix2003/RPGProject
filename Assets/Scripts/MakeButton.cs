@@ -22,9 +22,9 @@ public class MakeButton : MonoBehaviour
     if (btn.CompareTo("MeleeButton") == 0){
         hero.GetComponent<FighterAction>().SelectAttack("melee");
     }
-    // if magic button, do magic attack
-    else if (btn.CompareTo("MagicButton") == 0){
-        hero.GetComponent<FighterAction>().SelectAttack("magic");
+    // if ranged button, do ranged attack
+    else if (btn.CompareTo("RangedButton") == 0){
+        hero.GetComponent<FighterAction>().SelectAttack("range");
     }
     // if run, then run away
     else{

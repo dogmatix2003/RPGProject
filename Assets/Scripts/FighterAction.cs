@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class FighterAction : MonoBehaviour
 {
@@ -9,7 +10,7 @@ public class FighterAction : MonoBehaviour
     private GameObject meleePrefab;
 
     [SerializeField]
-    private GameObject magicPrefab;
+    private GameObject rangePrefab;
 
     [SerializeField]
     private GameObject faceIcon;
@@ -17,7 +18,7 @@ public class FighterAction : MonoBehaviour
     
     private GameObject currentAttack;
     private GameObject meleeAttack;
-    private GameObject magicAttack;
+    private GameObject rangedAttack;
 
     public void SelectAttack(string btn){
         GameObject victim  = hero;
@@ -25,10 +26,10 @@ public class FighterAction : MonoBehaviour
             victim = enemy;
         }
         if (btn.CompareTo("melee") == 0){
-            Debug.Log("Melee attack");
+            rangedAttack.GetComponent<ActionScript>().Attack(victim);
         }
-        else if (btn.CompareTo("magic") == 0){
-            Debug.Log("Magic attack");
+        else if (btn.CompareTo("ranged") == 0){
+            rangedAttack.GetComponent<ActionScript>().Attack(victim);
         }
         else{
             Debug.Log("Run away!");
